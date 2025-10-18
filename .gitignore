@@ -1,0 +1,5 @@
+# Ignorar las carpetas de caché de Python
+__pycache__/
+
+# Ignorar los archivos de Python compilados
+*.pyc
